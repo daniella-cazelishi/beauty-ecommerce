@@ -1,0 +1,693 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Blush Boutique E-commerce
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&amp;family=Roboto&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+    
+   body {
+      font-family: 'Roboto', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+ </head>
+ <script type="module" src="scripts/main.js"></script>
+ <body class="bg-pink-50 min-h-screen flex flex-col">
+  <!-- Header / Navbar -->
+  <header class="bg-pink-100 shadow-md sticky top-0 z-50">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+     <a class="text-3xl font-playfair text-pink-700 font-semibold tracking-wide" href="#">
+      Blush Boutique
+     </a>
+     <nav class="hidden md:flex space-x-8 text-pink-700 font-semibold">
+      <a class="hover:text-pink-900 transition" href="#products">
+       Shop
+      </a>
+      <a class="hover:text-pink-900 transition" href="#about">
+       About
+      </a>
+      <a class="hover:text-pink-900 transition" href="#contact">
+       Contact
+      </a>
+     </nav>
+     <div class="flex items-center space-x-4">
+      <button aria-label="Open cart" class="relative text-pink-700 hover:text-pink-900 focus:outline-none focus:ring-2 focus:ring-pink-400" id="cart-button">
+       <i class="fas fa-shopping-cart fa-lg">
+       </i>
+       <span class="absolute -top-2 -right-2 bg-pink-600 text-white rounded-full text-xs w-5 h-5 flex items-center justify-center font-semibold" id="cart-count">
+        0
+       </span>
+      </button>
+      <button aria-label="Open menu" class="md:hidden text-pink-700 hover:text-pink-900 focus:outline-none focus:ring-2 focus:ring-pink-400" id="menu-button">
+       <i class="fas fa-bars fa-lg">
+       </i>
+      </button>
+     </div>
+    </div>
+   </div>
+   <!-- Mobile menu -->
+   <nav class="hidden md:hidden bg-pink-100 px-4 pb-4 space-y-2" id="mobile-menu">
+    <a class="block text-pink-700 font-semibold hover:text-pink-900 transition" href="#products">
+     Shop
+    </a>
+    <a class="block text-pink-700 font-semibold hover:text-pink-900 transition" href="#about">
+     About
+    </a>
+    <a class="block text-pink-700 font-semibold hover:text-pink-900 transition" href="#contact">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <!-- Main content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+   <!-- Hero Section -->
+   <section class="text-center mb-16">
+    <h1 class="text-5xl font-playfair font-extrabold text-pink-700 mb-4">
+     Welcome to Blush Boutique
+    </h1>
+    <p class="text-pink-600 max-w-xl mx-auto text-lg sm:text-xl">
+     Discover feminine, elegant fashion pieces curated just for you. Shop our latest collection and embrace your blush.
+    </p>
+    <a class="inline-block mt-8 px-8 py-3 bg-pink-600 text-white rounded-full font-semibold text-lg hover:bg-pink-700 transition" href="#products">
+     Shop Now
+    </a>
+   </section>
+   <!-- Products Section -->
+   <section class="mb-20" id="products">
+    <h2 class="text-4xl font-playfair font-bold text-pink-700 mb-10 text-center">
+     Our Collection
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+     <!-- Product 1 -->
+<article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+  <img alt="Elegant blush pink floral dress on a mannequin in a softly lit boutique" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/ef64b5d4-f2ef-4926-d6c6-cf539d28c128.jpg" width="400"/>
+  <div class="p-4 flex flex-col flex-grow">
+    <h3 class="text-pink-700 font-semibold text-lg mb-2">
+      Blush Floral Dress
+    </h3>
+    <p class="text-pink-500 flex-grow">
+      A delicate floral print dress with soft blush tones, perfect for spring outings.
+    </p>
+   <div class="mt-2">
+  <label class="block text-pink-700 font-semibold mb-1" for="size-1">Size</label>
+  <select id="size-1" name="size-1" class="w-24 px-2 py-1 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400">
+    <option value="S">S</option>
+    <option value="M">M</option>
+    <option value="L">L</option>
+  </select>
+</div>
+    <div class="mt-4 flex items-center justify-between">
+      <span class="text-pink-700 font-bold text-xl">
+        ₱79.00
+      </span>
+      <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="1">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</article>
+     <!-- Product 2 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Rose gold delicate necklace with a small heart pendant on a white background" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/8b5404a5-bf5c-457e-da81-0b830bb2fb2c.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Rose Gold Necklace
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        A dainty rose gold necklace with a heart pendant, perfect for everyday elegance.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱45.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="2">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Product 3 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Soft blush pink silk scarf elegantly draped on a wooden chair in natural light" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/a7e5f06a-da63-4798-f39c-3ae1bd99b1fe.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Blush Silk Scarf
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        Luxurious silk scarf in a gentle blush shade, adds a touch of sophistication.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱35.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="3">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Product 4 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Blush pink leather handbag with gold hardware on a white marble surface" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/7186ba16-b2e4-443b-e0f0-6bd4c03f4fc8.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Blush Leather Handbag
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        Stylish blush leather handbag with gold accents, perfect for day-to-night wear.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱120.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="4">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Product 5 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Blush pink satin slip dress hanging on a vintage wooden hanger in soft natural light" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/7f5c33da-3740-4bc9-79b8-a3b1a5bdceb6.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Blush Satin Slip Dress
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        Smooth satin slip dress in blush pink, perfect for elegant evenings.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱95.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="5">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Product 6 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Pair of blush pink velvet high heels on a soft pink fabric background" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/fbf105e2-92ef-47d5-6c26-93a64714d4b7.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Blush Velvet Heels
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        Luxurious velvet heels in blush pink, perfect for special occasions.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱110.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="6">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Product 7 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Soft blush pink cashmere sweater folded neatly on a white wooden table" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/a29c87e4-f6ad-4256-fdb1-d9d77d5cbd8e.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Blush Cashmere Sweater
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        Cozy and soft cashmere sweater in a gentle blush tone, perfect for chilly days.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱130.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="7">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+     <!-- Product 8 -->
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Blush pink makeup bag with gold zipper on a marble countertop with soft lighting" class="w-full h-64 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/60e023ce-4665-43de-4bc8-913bb6f45d6e.jpg" width="400"/>
+      <div class="p-4 flex flex-col flex-grow">
+       <h3 class="text-pink-700 font-semibold text-lg mb-2">
+        Blush Makeup Bag
+       </h3>
+       <p class="text-pink-500 flex-grow">
+        Chic blush pink makeup bag with gold zipper, perfect for organizing your essentials.
+       </p>
+       <div class="mt-4 flex items-center justify-between">
+        <span class="text-pink-700 font-bold text-xl">
+         ₱25.00
+        </span>
+        <button class="add-to-cart-btn bg-pink-600 text-white px-4 py-2 rounded-full hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" data-id="8">
+         Add to Cart
+        </button>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- About Section -->
+   <section class="mb-20 max-w-4xl mx-auto text-center" id="about">
+    <h2 class="text-4xl font-playfair font-bold text-pink-700 mb-6">
+     About Blush Boutique
+    </h2>
+    <p class="text-pink-600 text-lg leading-relaxed">
+     Blush Boutique is your destination for feminine, elegant fashion with a soft pink aesthetic. We curate timeless pieces that celebrate grace and beauty. Our mission is to empower you to feel confident and radiant in every outfit.
+    </p>
+   </section>
+   <!-- Contact Section -->
+   <section class="mb-20 max-w-4xl mx-auto text-center" id="contact">
+    <h2 class="text-4xl font-playfair font-bold text-pink-700 mb-6">
+     Contact Us
+    </h2>
+    <p class="text-pink-600 text-lg mb-6">
+     Have questions or need assistance? Reach out to our friendly support team.
+    </p>
+    <form class="max-w-md mx-auto space-y-4 text-left" id="contact-form">
+     <label class="block text-pink-700 font-semibold" for="name">
+      Name
+     </label>
+     <input class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="name" name="name" placeholder="Your name" required="" type="text"/>
+     <label class="block text-pink-700 font-semibold" for="email">
+      Email
+     </label>
+     <input class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+     <label class="block text-pink-700 font-semibold" for="message">
+      Message
+     </label>
+     <textarea class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="message" name="message" placeholder="Write your message here..." required="" rows="4"></textarea>
+     <button class="w-full bg-pink-600 text-white py-3 rounded-full font-semibold hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" type="submit">
+      Send Message
+     </button>
+    </form>
+   </section>
+  </main>
+  <!-- Cart Sidebar -->
+  <aside aria-label="Shopping cart" class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out z-50 flex flex-col" id="cart-sidebar">
+   <div class="flex items-center justify-between p-6 border-b border-pink-200">
+    <h3 class="text-2xl font-playfair font-bold text-pink-700">
+     Your Cart
+    </h3>
+    <button aria-label="Close cart" class="text-pink-700 hover:text-pink-900 focus:outline-none focus:ring-2 focus:ring-pink-400" id="close-cart">
+     <i class="fas fa-times fa-lg">
+     </i>
+    </button>
+   </div>
+   <div class="flex-grow overflow-y-auto p-6 space-y-4" id="cart-items">
+    <p class="text-pink-500 text-center">
+     Your cart is empty.
+    </p>
+   </div>
+   <div class="p-6 border-t border-pink-200">
+    <div class="flex justify-between text-pink-700 font-semibold text-xl mb-4">
+     <span>
+      Total:
+     </span>
+     <span id="cart-total">
+      ₱0.00
+     </span>
+    </div>
+    <button class="w-full bg-pink-600 text-white py-3 rounded-full font-semibold hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="checkout-button">
+     Proceed to Checkout
+    </button>
+   </div>
+  </aside>
+  <!-- Checkout Modal -->
+  <div class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-60 p-4" id="checkout-modal">
+   <div class="bg-white rounded-lg max-w-lg w-full p-6 relative max-h-[90vh] overflow-y-auto">
+    <button aria-label="Close checkout" class="absolute top-4 right-4 text-pink-700 hover:text-pink-900 focus:outline-none focus:ring-2 focus:ring-pink-400" id="close-checkout">
+     <i class="fas fa-times fa-lg">
+     </i>
+    </button>
+    <h3 class="text-3xl font-playfair font-bold text-pink-700 mb-6 text-center">
+     Checkout
+    </h3>
+    <form class="space-y-6 text-left" id="checkout-form">
+     <fieldset class="border border-pink-300 rounded-md p-4">
+      <legend class="text-pink-700 font-semibold text-lg px-2">
+       Shipping Address
+      </legend>
+      <div class="mt-2 space-y-4">
+       <div>
+        <label class="block text-pink-700 font-semibold mb-1" for="fullName">
+         Full Name
+        </label>
+        <input class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="fullName" name="fullName" placeholder="Your full name" required="" type="text"/>
+       </div>
+       <div>
+        <label class="block text-pink-700 font-semibold mb-1" for="emailCheckout">
+         Email
+        </label>
+        <input class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="emailCheckout" name="emailCheckout" placeholder="you@example.com" required="" type="email"/>
+       </div>
+       <div>
+        <label class="block text-pink-700 font-semibold mb-1" for="address">
+         Address
+        </label>
+        <textarea class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="address" name="address" placeholder="1234 Blush St, City, Country" required="" rows="3"></textarea>
+       </div>
+      </div>
+     </fieldset>
+     <fieldset class="border border-pink-300 rounded-md p-4">
+      <legend class="text-pink-700 font-semibold text-lg px-2">
+       Billing Address
+      </legend>
+      <div class="mt-2 space-y-4">
+       <div>
+        <label class="inline-flex items-center text-pink-700 font-semibold cursor-pointer">
+         <input checked="" class="form-checkbox text-pink-600" id="sameAsShipping" name="sameAsShipping" type="checkbox"/>
+         <span class="ml-2 select-none">
+          Same as shipping address
+         </span>
+        </label>
+       </div>
+       <div id="billing-address-fields" class="space-y-4 mt-2 hidden">
+        <div>
+         <label class="block text-pink-700 font-semibold mb-1" for="billingFullName">
+          Full Name
+         </label>
+         <input class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="billingFullName" name="billingFullName" placeholder="Billing full name" type="text"/>
+        </div>
+        <div>
+         <label class="block text-pink-700 font-semibold mb-1" for="billingAddress">
+          Address
+         </label>
+         <textarea class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="billingAddress" name="billingAddress" placeholder="Billing address" rows="3"></textarea>
+        </div>
+       </div>
+      </div>
+     </fieldset>
+     <fieldset class="border border-pink-300 rounded-md p-4">
+      <legend class="text-pink-700 font-semibold text-lg px-2">
+       Payment Information
+      </legend>
+      <div class="mt-2 space-y-4">
+       <div>
+        <label class="block text-pink-700 font-semibold mb-1" for="cardNumber">
+         Card Number
+        </label>
+        <input autocomplete="cc-number" class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="cardNumber" maxlength="19" name="cardNumber" pattern="[\d\s]{13,19}" placeholder="1234 5678 9012 3456" required="" type="text"/>
+       </div>
+       <div class="flex space-x-4">
+        <div class="flex-1">
+         <label class="block text-pink-700 font-semibold mb-1" for="expiry">
+          Expiry Date
+         </label>
+         <input autocomplete="cc-exp" class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="expiry" maxlength="5" name="expiry" pattern="(0[1-9]|1[0-2])\/?([0-9]{2})" placeholder="MM/YY" required="" type="text"/>
+        </div>
+        <div class="flex-1">
+         <label class="block text-pink-700 font-semibold mb-1" for="cvv">
+          CVV
+         </label>
+         <input autocomplete="cc-csc" class="w-full px-4 py-2 border border-pink-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-400" id="cvv" maxlength="4" name="cvv" pattern="\d{3,4}" placeholder="123" required="" type="text"/>
+        </div>
+       </div>
+      </div>
+     </fieldset>
+     <button class="w-full bg-pink-600 text-white py-3 rounded-full font-semibold hover:bg-pink-700 transition focus:outline-none focus:ring-2 focus:ring-pink-400" type="submit">
+      Complete Purchase
+     </button>
+    </form>
+   </div>
+  </div>
+  <script>
+   // Mobile menu toggle
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Cart sidebar toggle
+    const cartButton = document.getElementById('cart-button');
+    const cartSidebar = document.getElementById('cart-sidebar');
+    const closeCartButton = document.getElementById('close-cart');
+    const cartCount = document.getElementById('cart-count');
+    const cartItemsContainer = document.getElementById('cart-items');
+    const cartTotal = document.getElementById('cart-total');
+    const checkoutButton = document.getElementById('checkout-button');
+
+    cartButton.addEventListener('click', () => {
+      cartSidebar.classList.remove('translate-x-full');
+      cartSidebar.classList.add('translate-x-0');
+      mobileMenu.classList.add('hidden');
+    });
+
+    closeCartButton.addEventListener('click', () => {
+      cartSidebar.classList.add('translate-x-full');
+      cartSidebar.classList.remove('translate-x-0');
+    });
+
+    // Checkout modal toggle
+    const checkoutModal = document.getElementById('checkout-modal');
+    const closeCheckoutButton = document.getElementById('close-checkout');
+
+    checkoutButton.addEventListener('click', () => {
+      checkoutModal.classList.remove('hidden');
+      cartSidebar.classList.add('translate-x-full');
+      cartSidebar.classList.remove('translate-x-0');
+    });
+
+    closeCheckoutButton.addEventListener('click', () => {
+      checkoutModal.classList.add('hidden');
+    });
+
+    // Cart data and functions
+    const products = [
+      {
+        id: 1,
+        name: 'Blush Floral Dress',
+        price: 79.0,
+        image: 'https://storage.googleapis.com/a1aa/image/ef64b5d4-f2ef-4926-d6c6-cf539d28c128.jpg',
+        alt: 'Elegant blush pink floral dress on a mannequin in a softly lit boutique',
+      },
+      {
+        id: 2,
+        name: 'Rose Gold Necklace',
+        price: 45.0,
+        image: 'https://placehold.co/400x400/png?text=Rose+Gold+Necklace',
+        alt: 'Rose gold delicate necklace with a small heart pendant on a white background',
+      },
+      {
+        id: 3,
+        name: 'Blush Silk Scarf',
+        price: 35.0,
+        image: 'https://placehold.co/400x400/png?text=Blush+Silk+Scarf',
+        alt: 'Soft blush pink silk scarf elegantly draped on a wooden chair in natural light',
+      },
+      {
+        id: 4,
+        name: 'Blush Leather Handbag',
+        price: 120.0,
+        image: 'https://placehold.co/400x400/png?text=Blush+Leather+Handbag',
+        alt: 'Blush pink leather handbag with gold hardware on a white marble surface',
+      },
+      {
+        id: 5,
+        name: 'Blush Satin Slip Dress',
+        price: 95.0,
+        image: 'https://placehold.co/400x400/png?text=Blush+Satin+Slip+Dress',
+        alt: 'Blush pink satin slip dress hanging on a vintage wooden hanger in soft natural light',
+      },
+      {
+        id: 6,
+        name: 'Blush Velvet Heels',
+        price: 110.0,
+        image: 'https://placehold.co/400x400/png?text=Blush+Velvet+Heels',
+        alt: 'Pair of blush pink velvet high heels on a soft pink fabric background',
+      },
+      {
+        id: 7,
+        name: 'Blush Cashmere Sweater',
+        price: 130.0,
+        image: 'https://placehold.co/400x400/png?text=Blush+Cashmere+Sweater',
+        alt: 'Soft blush pink cashmere sweater folded neatly on a white wooden table',
+      },
+      {
+        id: 8,
+        name: 'Blush Makeup Bag',
+        price: 25.0,
+        image: 'https://placehold.co/400x400/png?text=Blush+Makeup+Bag',
+        alt: 'Blush pink makeup bag with gold zipper on a marble countertop with soft lighting',
+      },
+    ];
+
+    let cart = {};
+
+    function updateCartCount() {
+      const count = Object.values(cart).reduce((acc, item) => acc + item.quantity, 0);
+      cartCount.textContent = count;
+      if (count === 0) {
+        cartCount.classList.add('hidden');
+        checkoutButton.disabled = true;
+      } else {
+        cartCount.classList.remove('hidden');
+        checkoutButton.disabled = false;
+      }
+    }
+
+ function formatPrice(price) {
+  return `₱${price.toFixed(2)}`;
+}
+    function renderCart() {
+      cartItemsContainer.innerHTML = '';
+      const items = Object.values(cart);
+      if (items.length === 0) {
+        cartItemsContainer.innerHTML = '<p class="text-pink-500 text-center">Your cart is empty.</p>';
+        cartTotal.textContent = formatPrice(0);
+        checkoutButton.disabled = true;
+        return;
+      }
+      let total = 0;
+      items.forEach((item) => {
+        total += item.price * item.quantity;
+        const itemDiv = document.createElement('div');
+        itemDiv.className = 'flex items-center space-x-4 border-b border-pink-200 pb-4';
+        itemDiv.innerHTML = `
+          <img src="${item.image}" alt="${item.alt}" class="w-16 h-16 object-cover rounded-md" />
+          <div class="flex-grow">
+            <h4 class="text-pink-700 font-semibold">${item.name}</h4>
+            <p class="text-pink-500">${formatPrice(item.price)} x ${item.quantity}</p>
+          </div>
+          <div class="flex flex-col items-center space-y-1">
+            <button aria-label="Increase quantity" data-id="${item.id}" class="increase-qty text-pink-600 hover:text-pink-800 focus:outline-none focus:ring-2 focus:ring-pink-400">
+              <i class="fas fa-chevron-up"></i>
+            </button>
+            <button aria-label="Decrease quantity" data-id="${item.id}" class="decrease-qty text-pink-600 hover:text-pink-800 focus:outline-none focus:ring-2 focus:ring-pink-400">
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <button aria-label="Remove item" data-id="${item.id}" class="remove-item text-pink-600 hover:text-pink-800 focus:outline-none focus:ring-2 focus:ring-pink-400 mt-1">
+              <i class="fas fa-trash-alt"></i>
+            </button>
+          </div>
+        `;
+        cartItemsContainer.appendChild(itemDiv);
+      });
+      cartTotal.textContent = formatPrice(total);
+      checkoutButton.disabled = false;
+
+      // Add event listeners for increase, decrease, remove
+      const increaseButtons = cartItemsContainer.querySelectorAll('.increase-qty');
+      increaseButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-id');
+          cart[id].quantity++;
+          updateCartCount();
+          renderCart();
+        });
+      });
+      const decreaseButtons = cartItemsContainer.querySelectorAll('.decrease-qty');
+      decreaseButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-id');
+          if (cart[id].quantity > 1) {
+            cart[id].quantity--;
+          } else {
+            delete cart[id];
+          }
+          updateCartCount();
+          renderCart();
+        });
+      });
+      const removeButtons = cartItemsContainer.querySelectorAll('.remove-item');
+      removeButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-id');
+          delete cart[id];
+          updateCartCount();
+          renderCart();
+        });
+      });
+    }
+
+    // Add to cart buttons
+    const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+    addToCartButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-id');
+        const product = products.find((p) => p.id == id);
+        if (!cart[id]) {
+          cart[id] = { ...product, quantity: 1 };
+        } else {
+          cart[id].quantity++;
+        }
+        updateCartCount();
+        renderCart();
+        // Open cart sidebar on add
+        cartSidebar.classList.remove('translate-x-full');
+        cartSidebar.classList.add('translate-x-0');
+      });
+    });
+
+    // Checkout form submission
+    const checkoutForm = document.getElementById('checkout-form');
+    checkoutForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Validate billing address if not same as shipping
+      const sameAsShipping = document.getElementById('sameAsShipping').checked;
+      if (!sameAsShipping) {
+        const billingFullName = document.getElementById('billingFullName').value.trim();
+        const billingAddress = document.getElementById('billingAddress').value.trim();
+        if (!billingFullName || !billingAddress) {
+          alert('Please fill out the billing address fields or check "Same as shipping address".');
+          return;
+        }
+      }
+      alert('Thank you for your purchase! Your order has been placed.');
+      cart = {};
+      updateCartCount();
+      renderCart();
+      checkoutModal.classList.add('hidden');
+      checkoutForm.reset();
+      // Reset billing address fields visibility
+      billingAddressFields.classList.add('hidden');
+      document.getElementById('sameAsShipping').checked = true;
+    });
+
+    // Contact form submission
+    const contactForm = document.getElementById('contact-form');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for contacting us! We will get back to you shortly.');
+      contactForm.reset();
+    });
+
+    // Initialize cart count and render
+    updateCartCount();
+    renderCart();
+
+    // Close checkout modal on outside click
+    checkoutModal.addEventListener('click', (e) => {
+      if (e.target === checkoutModal) {
+        checkoutModal.classList.add('hidden');
+      }
+    });
+
+    // Billing address toggle
+    const sameAsShippingCheckbox = document.getElementById('sameAsShipping');
+    const billingAddressFields = document.getElementById('billing-address-fields');
+
+    sameAsShippingCheckbox.addEventListener('change', () => {
+      if (sameAsShippingCheckbox.checked) {
+        billingAddressFields.classList.add('hidden');
+        // Clear billing fields when hidden
+        document.getElementById('billingFullName').value = '';
+        document.getElementById('billingAddress').value = '';
+      } else {
+        billingAddressFields.classList.remove('hidden');
+      }
+    });
+  </script>
+ </body>
+</html>

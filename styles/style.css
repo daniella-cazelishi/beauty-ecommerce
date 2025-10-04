@@ -1,0 +1,19 @@
+/* Adds a gentle fade-in animation for sections */
+section {
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Product hover glow */
+.add-to-cart:hover {
+  box-shadow: 0 0 10px rgba(236, 72, 153, 0.5);
+}
+
+/* Smooth scroll for nav links */
+html {
+  scroll-behavior: smooth;
+}
